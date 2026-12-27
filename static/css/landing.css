@@ -1,4 +1,4 @@
-/* Landing page hero. Every rule is scoped to .hero so nothing else changes. */
+/* Landing page only: hero and video modal. */
 
 .hero {
     display: flex;
@@ -156,4 +156,41 @@
 @media (max-width: 480px) {
     .hero { padding: 2.5rem 1rem 2rem; }
     .hero .mock-stats { grid-template-columns: 1fr; }
+}
+
+/* Video modal */
+
+.video-modal {
+    margin: auto;
+    width: min(90vw, 800px);
+    max-width: none;
+    padding: 0;
+    border: none;
+    border-radius: var(--radius-md);
+    background: var(--ink);
+}
+
+.video-modal::backdrop { background: rgba(15, 15, 15, 0.7); }
+
+.video-modal-body { padding: 0.5rem 0.75rem 0.75rem; }
+
+.video-modal-close {
+    display: block;
+    margin: 0 0 0.25rem auto;
+    padding: 0 0.25rem;
+    background: none;
+    border: none;
+    color: var(--paper);
+    font-size: 1.75rem;
+    line-height: 1.2;
+    cursor: pointer;
+}
+
+.video-modal-frame { aspect-ratio: 16 / 9; }
+
+.video-modal-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
 }
