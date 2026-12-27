@@ -1,0 +1,159 @@
+/* Landing page hero. Every rule is scoped to .hero so nothing else changes. */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.625rem;
+    max-width: none;
+    margin: 0;
+    padding: 3rem 1.5rem 2.75rem;
+    background: var(--paper-card);
+    text-align: center;
+}
+
+.hero .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: #e3f5ee;
+    border: 1px solid #b5e3d1;
+    color: #0f6e50;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    padding: 0.2rem 0.85rem;
+    margin-bottom: 1.75rem;
+}
+
+.hero .hero-badge::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #1d9e75;
+}
+
+.hero .hero-title {
+    font-family: var(--font-body);
+    font-size: clamp(2rem, 6vw, 2.75rem);
+    font-weight: 600;
+    line-height: 1.15;
+    margin-bottom: 1.1rem;
+}
+
+.hero .hero-title em {
+    display: block;
+    font-style: normal;
+    color: #1d9e75;
+}
+
+.hero .hero-subtitle {
+    max-width: 430px;
+    margin: 0 auto 1.9rem;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.hero .hero-actions {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.hero .btn-primary {
+    background: var(--ink);
+    color: #fff;
+    border-radius: 9px;
+    padding: 0.55rem 1.45rem;
+}
+
+.hero .btn-primary:hover { background: var(--ink-soft); }
+
+.hero .hero-visual {
+    display: flex;
+    width: 100%;
+    max-width: 584px;
+    scroll-margin-top: 76px;
+}
+
+.hero .mock-card {
+    max-width: none;
+    padding: 1rem;
+    background: var(--paper);
+    border-radius: 14px;
+    box-shadow: none;
+    text-align: left;
+}
+
+.hero .mock-dots {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 0.75rem;
+}
+
+.hero .mock-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #f09595;
+}
+
+.hero .mock-dots span:nth-child(2) { background: #fac775; }
+.hero .mock-dots span:nth-child(3) { background: #9fe1cb; }
+
+.hero .mock-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.65rem;
+    margin-bottom: 0.65rem;
+}
+
+.hero .mock-stat,
+.hero .mock-bars {
+    background: var(--paper-card);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.hero .mock-stat {
+    display: flex;
+    flex-direction: column;
+    padding: 0.7rem 0.95rem;
+}
+
+.hero .mock-label {
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ink-faint);
+}
+
+.hero .mock-value {
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.hero .mock-note { font-size: 0.7rem; color: var(--ink-faint); }
+.hero .mock-note-up { color: #d64545; }
+.hero .mock-note-good { color: #1d9e75; }
+
+.hero .mock-bars { gap: 0.3rem; padding: 0.7rem 0.95rem; }
+
+.hero .mock-bar-row { grid-template-columns: 40px 1fr; }
+
+.hero .mock-cat { text-align: center; color: var(--ink-muted); font-weight: 400; }
+
+.hero .mock-bar-track { height: 7px; }
+
+.hero .mock-bar-food { width: 72%; background: #ef9f27; }
+.hero .mock-bar-travel { width: 48%; background: #378add; }
+.hero .mock-bar-bills { width: 38%; background: #7f77dd; }
+
+@media (max-width: 480px) {
+    .hero { padding: 2.5rem 1rem 2rem; }
+    .hero .mock-stats { grid-template-columns: 1fr; }
+}
